@@ -278,7 +278,7 @@ __pycache__/
 
 ### 1. Clone Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/diproylive/Redis-python.git
 ```
 
 ### 2. Enter Project Directory
