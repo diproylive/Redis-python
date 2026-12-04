@@ -271,3 +271,47 @@ __pycache__/
     `requirements.txt` instead.
 -   The `memurai-cli ping` check tests the server; it does not install
     the Python `redis` package. These are two separate setup steps.
+
+
+
+# Complete Git Clone Workflow (Python)
+
+### 1. Clone Repository
+```bash
+git clone <repository-url>
+```
+
+### 2. Enter Project Directory
+```bash
+cd project-name
+```
+
+### 3. Create Virtual Environment
+```bash
+py -3.14 -m venv venv
+```
+
+### 4. Activate Virtual Environment
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 5. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run Project
+```bash
+python main.py
+```
+
+
+
+
+
+
+
+
+
+
